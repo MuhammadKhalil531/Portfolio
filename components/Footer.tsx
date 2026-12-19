@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className="border-t border-border py-5">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-5 text-sm text-muted sm:flex-row sm:px-8">
         <p>
-          © {new Date().getFullYear()} {profile.name}. Built with Next.js.
+          © {new Date().getFullYear()} {profile.name}
         </p>
         <div className="flex items-center gap-4">
           <a href={links.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" className="hover:text-accent">
